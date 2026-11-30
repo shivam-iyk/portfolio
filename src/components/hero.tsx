@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { ArrowDown } from "lucide-react";
-import { Abril_Fatface, Dynalight, Lora } from "next/font/google";
+import { Abril_Fatface, Dynalight, Poppins } from "next/font/google";
 import { cn, scrollToSection } from "@/lib/utils";
 import { useTheme } from "next-themes";
 import Socials from "./socials";
@@ -17,7 +17,7 @@ const Grainient = lazy(() => import("./ui/grainient"));
 
 const dynalight = Dynalight({ subsets: ["latin"], weight: "400" });
 const abrilFlatface = Abril_Fatface({ subsets: ["latin"], weight: "400" });
-const lora = Lora({ subsets: ["latin"], weight: "400" });
+const poppins = Poppins({ subsets: ["latin"], weight: ["400"] });
 
 export default function Hero() {
   const username = process.env.NEXT_PUBLIC_GITHUB_USERNAME || "shivam-iyk";
@@ -115,7 +115,7 @@ export default function Hero() {
               <p
                 className={cn(
                   "text-xl md:text-2xl text-muted-foreground",
-                  lora.className,
+                  poppins.className,
                 )}
               >
                 I build modern, scalable web applications by turning ideas into

@@ -20,7 +20,7 @@ import {
 import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
 import LetterGlitch from "./ui/letter-glitch";
-import { Abril_Fatface, Lora } from "next/font/google";
+import { Abril_Fatface } from "next/font/google";
 
 type TimelineItem = {
   type: "work" | "education";
@@ -33,10 +33,6 @@ type TimelineItem = {
 };
 
 const abrilFlatface = Abril_Fatface({ weight: ["400"], subsets: ["latin"] });
-const lora = Lora({
-  weight: ["600"],
-  subsets: ["latin"],
-});
 
 const experiences: TimelineItem[] = [
   {
@@ -287,8 +283,7 @@ export default function Experience() {
                         <div>
                           <CardTitle
                             className={cn(
-                              "sm:text-xl text-lg font-bold tracking-tight",
-                              lora.className,
+                              "sm:text-xl text-lg font-semibold tracking-tight",
                             )}
                           >
                             {exp.title}

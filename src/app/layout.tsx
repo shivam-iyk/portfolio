@@ -7,7 +7,7 @@ import { Toaster } from "@/components/ui/sonner";
 import { Analytics } from "@vercel/analytics/react";
 import TanstackProvider from "@/context/tanstack-provider";
 
-const lora = Poppins({
+const poppins = Poppins({
   weight: ["400", "600", "800", "900"],
   subsets: ["latin"],
 });
@@ -97,7 +97,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className="light" suppressHydrationWarning>
-      <body className={lora.className}>
+      <body className={poppins.className}>
         <TanstackProvider>
           <ThemeProvider
             attribute="class"

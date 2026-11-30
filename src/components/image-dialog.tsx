@@ -43,11 +43,11 @@ function ImageDialog({
           src={imageError ? "/placeholder.svg?height=400&width=600" : src}
           alt={name}
           draggable={false}
-          fill
           onError={() => setImageError(true)}
           className={`object-cover select-none rounded-t-lg h-full ${
             imageError ? "object-center" : "object-left-top"
           } cursor-pointer`}
+          fill
         />
       </DialogTrigger>
       <DialogContent className="md:max-w-7xl sm:w-3xl w-full p-1 [&>button[data-slot='close']]:hidden border-0 focus-visible:outline-none">

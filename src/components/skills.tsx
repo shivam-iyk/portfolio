@@ -4,12 +4,11 @@ import { motion } from "framer-motion";
 import Image from "next/image";
 import { Layout, Server, Cog } from "lucide-react";
 import { cn } from "@/lib/utils";
-import { Abril_Fatface, Lora } from "next/font/google";
+import { Abril_Fatface } from "next/font/google";
 import { lazy, Suspense } from "react";
 
 const GridMotion = lazy(() => import("./ui/grid-motion"));
 
-const lora = Lora({ weight: ["700"], subsets: ["latin"] });
 const abrilFlatface = Abril_Fatface({ weight: ["400"], subsets: ["latin"] });
 
 const techLogos = [
@@ -279,8 +278,7 @@ export default function Skills() {
                 <div className="flex flex-col items-center mb-6">
                   <h3
                     className={cn(
-                      "sm:text-3xl text-2xl font-bold tracking-tight",
-                      lora.className,
+                      "sm:text-3xl text-2xl font-semibold tracking-tight",
                     )}
                   >
                     {category.title}
