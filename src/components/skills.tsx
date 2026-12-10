@@ -229,6 +229,16 @@ export default function Skills() {
           icon: "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/shadcnui.svg",
         },
         {
+          name: "Figma",
+          icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg",
+          highlight: true,
+        },
+        {
+          name: "Claude",
+          icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/claude/claude-original.svg",
+          highlight: true,
+        },
+        {
           name: "Zod",
           icon: "https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/zod.svg",
         },
@@ -240,6 +250,7 @@ export default function Skills() {
           name: "Axios",
           icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/axios/axios-plain.svg",
         },
+
         {
           name: "Adobe Analytics",
           icon: "/adobe.png",
@@ -248,6 +259,7 @@ export default function Skills() {
         {
           name: "Razorpay",
           icon: "/razorpay.webp",
+          highlight: true,
         },
       ],
     },
