@@ -259,7 +259,6 @@ export default function Skills() {
         {
           name: "Razorpay",
           icon: "/razorpay.webp",
-          highlight: true,
         },
       ],
     },
